@@ -1,3 +1,5 @@
+
+
 # LoRA Dataset Webui
 This project aims to help with the creation and management of LoRa training datasets.
 Scroll down to the bottom of the page for a feature overview.
@@ -37,7 +39,7 @@ Access the webui on the following URL: http://127.0.0.1:8080/
 
 If tagging/cropping/etc is too slow, try run `pip install onnxruntime-gpu`, but keep in mind that this will use some of your VRAM.
 
-### download-dependencies.py
+### download_dependencies.py
 Running this script is recommended to get all features of the webui.
 
 **using start.bat already downloads all dependencies by default**
